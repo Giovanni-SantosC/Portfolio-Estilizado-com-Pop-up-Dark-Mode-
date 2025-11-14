@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giovanni dos Santos Carvalho | Links</title>
+    <link rel="shortcut icon" href="img/icons8-formato-16.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+
+    <meta name="description"
+        content="Página central de links de Giovanni dos Santos Carvalho, Desenvolvedor de software Full Stack.">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="perfil">
+            <img class="perfil__foto" src="img/fotoOficial-Giovanni.jpg" alt="Foto de Giovanni dos Santos Carvalho">
+            <div class="perfil__texto">
+                <h1>Giovanni dos Santos Carvalho</h1>
+                <p>Desenvolvedor de Software Full Stack</p>
+            </div>
+        </header>
+
+        <section class="links">
+            <h2 class="sr-only">Links Principais</h2>
+            <ul>
+                <li><a href="https://github.com/Giovanni-SantosC" target="_self">Portfólio</a></li>
+                <li><a href="https://www.linkedin.com/in/giovanni-carvalho-/" target="_self">LinkedIn</a></li>
+                <li><a href="https://github.com/Giovanni-SantosC" target="_self">GitHub</a></li>
+                <li><a onclick="abrirPopup()">Entre em Contato</a></li>
+            </ul>
+        </section>
+
+
+
+        <footer class="rodape">
+            <p>&copy; 2025 | Desenvolvido com ❤️ por Giovanni dos Santos Carvalho</p>
+        </footer>
+
+    </main>
+
+    <div id="overlay" style="display: none;"></div>
+
+    <div class="pop-up" style="display: none;">
+
+        <h2>Entre em Contato</h2>
+
+        <div class="email">
+            <h2>E-mail: </h2>
+            <div class="lado-lado">
+                <img src="img/icons8-nova-mensagem-16.png" alt="">
+                <p>giovannicarvalho0508@gmail.com</p>
+            </div><!-- lado-lado -->
+        </div><!-- telefone -->
+
+        <div class="telefone">
+            <h2>Telefone: </h2>
+            <div class="lado-lado">
+                <img src="img/icons8-telefones-16.png" alt="">
+                <p>(11) 97449-0790</p>
+            </div><!--lado-lado-->
+        </div><!-- telefone -->
+
+        <div class="button">
+            <button onclick="fecharPopup()">Fechar</button>
+        </div><!--button-->
+
+    </div><!--pop-up-->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
